@@ -1,7 +1,7 @@
 import os
 
 from main.app import create_app
-from fill_db import fill_db
+from main.fill_db import fill_db
 
 if __name__ == '__main__':
     app = create_app()
